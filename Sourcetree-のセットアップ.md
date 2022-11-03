@@ -7,8 +7,7 @@ Sourcetree を使用して Repository をクローンする方法を以下に示
 1. Clone<br><img width="600" alt="Untitled 4" src="https://user-images.githubusercontent.com/3115651/199676720-7c0c33ce-9285-4323-9a9a-9789127c8f04.png">
 1. Clone するリポジトリをブラウザで開いて、URL をコピー<br><img width="600" alt="Untitled 4" src="https://user-images.githubusercontent.com/3115651/199676755-104626eb-0fd8-4f87-a8a8-68107e6d78c3.png">
 1. コピーした URL を1つ目の入力欄に入れ、保存先のディレクトリを2つ目の入力欄で指定して、クローン<br><img width="600" alt="Untitled 6" src="https://user-images.githubusercontent.com/3115651/199677325-3a26f38d-d879-475b-9b69-7675d746bef5.png">
-1. ソースコード取得完了
-<img width="600" alt="Untitled 7" src="https://user-images.githubusercontent.com/3115651/199677684-b0f8c214-c85b-41f9-9666-a3099033eb94.png">
+1. ソースコード取得完了<br><img width="600" alt="Untitled 7" src="https://user-images.githubusercontent.com/3115651/199677684-b0f8c214-c85b-41f9-9666-a3099033eb94.png">
 
 ------
 
