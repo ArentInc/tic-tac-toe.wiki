@@ -4,5 +4,5 @@ Welcome to the tic-tac-toe wiki!
 - [[仕様書]]
 
 参考情報
-- [[Sourcetree のセットアップ]]
+- [[Sourcetree のセットアップ & Repository のクローン]]
 - [[NodeJS のインストール]]
